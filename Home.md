@@ -17,11 +17,14 @@ _Taking ICESat-2 to the mountains: a workflow using satellite laser altimetry to
 [geopandas](http://geopandas.org/)  
 
 ## Collaborators
+  Shashank Bhushan
   Vibhor Agarwal  
   Michelle Hu  
   Friedrich Knuth  
   HP Marshall  
   Justin Pflug  
+  Mariama Dryak
+  Will Kochtitzky
 
 ### Team Lead:
 Shashank Bhushan  
