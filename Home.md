@@ -23,8 +23,8 @@ _Taking ICESat-2 to the mountains: a workflow using satellite laser altimetry to
   Friedrich Knuth  
   HP Marshall  
   Justin Pflug  
-  Mariama Dryak
-Will Kochtitzky  
+  Mariama Dryak  
+  Will Kochtitzky  
 
 ### Team Lead:
 Shashank Bhushan  
