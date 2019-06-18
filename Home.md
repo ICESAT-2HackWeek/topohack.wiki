@@ -32,3 +32,4 @@ Amy Steicker
 
 ***
 ## References
+[ATL06 technical references](https://nsidc.org/sites/nsidc.org/files/technical-references/ATL06-data-dictionary-v001.pdf)
