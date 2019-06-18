@@ -1,7 +1,7 @@
 #### Basic instructions to work from branch
 
 $git clone https://github.com/ICESAT-2HackWeek/topohack.git  
-$cd topohack
+$cd topohack  
 $git checkout -b branch_name  
 
 _make changes or add new files_  
