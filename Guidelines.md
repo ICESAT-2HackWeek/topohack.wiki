@@ -1,0 +1,1 @@
+https://geohackweek.github.io/wiki/project_guidelines.html
