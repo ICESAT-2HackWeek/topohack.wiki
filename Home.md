@@ -26,7 +26,7 @@ _Taking ICESat-2 to the mountains: a workflow using satellite laser altimetry to
 - [ ] Merge all open pull requests (All)
 - [ ] Make sure everyone is up to date with the latest changes (All)
 - [ ] Work with data-access notebooks to download ICESat-2 data using spatial and temporal filters (All)
-- [ ] Explore and understand ATL06 products, flags, and [theoretical basis](https://nsidc.org/sites/nsidc.org/files/technical-references/ATL06-data-dictionary-v001.pdf)  (All)
+- [ ] Explore and understand ATL06 [variables](https://nsidc.org/sites/nsidc.org/files/technical-references/ATL06-data-dictionary-v001.pdf), flags, and [theoretical basis](https://icesat-2.gsfc.nasa.gov/sites/default/files/page_files/ICESat2_ATL06_ATBD_r001.pdf) (All)
 - [ ] Learn how to subset ATL06 data based on flags using tutorial notebooks  (All)
 - [ ] Start creating a python library to make it easier to download by spatial and temporal filters (Joe)
 - [ ] Work with HDF5 files as xarray datasets and/or geopandas/shapely polygons ( )
