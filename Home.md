@@ -8,18 +8,35 @@ _Taking ICESat-2 to the mountains: a workflow using satellite laser altimetry to
 * Compare elevation profiles from ICESat-2 [ATL06](https://nsidc.org/data/atl06) products over complex terrain with existing high-resolution DEM datasets
 * Compare Snow-off DEM over Grand Mesa with winter (October to February) IceSat-2 collects. 
 
-## Goals
-- [x] Practice collaborating with git 
-- [x] Explore OpenAltimetry and utility with multiple locations and time periods   
-- [ ] Work with tutorial notebook to download ICESat-2 data using spatial and temporal filters
-- [ ] Explore and understand ATL06 products, flags, and theoretical basis 
-- [ ] Learn how to subset ATL03 and ATL06 data based on flags 
-- [ ] Create a python library to make it easier to download by spatial and temporal filters
-- [ ] Convert the HDF5 files to xarray and geopandas/shapely polygons 
-- [ ] Intersect ICESat-2 data with RGI glacier polygons to get a sense of bare ground coverage near glaciers.  
-- [ ] Evaluate/Compare the topography resolved by ICESat-2 profiles along steep mountains with topographic profiles returned from high-resolution DEMs.  
-- [ ] Get a sense of snow accumulation (depth) by comparing Snow-off DEM over Grand Mesa with winter (October to February) IceSat-2 collects.  
+## Goals and Agenda
 
+#### Monday
+- [x] Explore OpenAltimetry and utility with multiple locations and time periods (All)
+
+#### Tuesday
+- [x] Introductions (All)
+- [x] Practice collaborating with git (All)
+- [x] Add and present utility to download validation data staged with Google Drive storage (Friedrich)
+- [x] Create distilled example of data-access tutorial (Michelle)
+- [x] Discuss general objectives (All)
+
+#### Wednesday
+- [ ] Work with data-access notebooks to download ICESat-2 data using spatial and temporal filters (All)
+- [ ] Explore and understand ATL06 products, flags, and theoretical basis  (All)
+- [ ] Learn how to subset ATL06 data based on flags using tutorial notebooks  (All)
+- [ ] Start creating a python library to make it easier to download by spatial and temporal filters (Joe, Friedrich)
+- [ ] Convert the HDF5 files to xarray datasets and/or geopandas/shapely polygons ( )
+
+#### Thursday
+- [ ] Evaluate/Compare the topography resolved by ICESat-2 profiles along steep mountains with topographic profiles returned from high-resolution DEMs. 
+- [ ] Get a sense of snow accumulation (depth) by comparing Snow-off DEM over Grand Mesa with winter (October to February) IceSat-2 collects. 
+
+#### Friday
+- [ ] Summarize progress and next steps
+
+#### Might be nice or useful...
+- [ ] Intersect ICESat-2 data with RGI glacier polygons to get a sense of bare ground coverage near glaciers.  
+ 
 
 ## Methods/Planned Approach
 
