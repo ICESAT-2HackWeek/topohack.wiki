@@ -31,7 +31,7 @@ _Taking ICESat-2 to the mountains: a workflow using satellite laser altimetry to
 - [ ] Start creating a python library to make it easier to download by spatial and temporal filters (Joe)
 - [ ] Work with HDF5 files as xarray datasets and/or geopandas/shapely polygons ( )
 - [ ] Compare profile of ATL06 latitude, longitude, h_li to elevations extracted from WADNR lidar DEM over Mt Baker, Washington (Friedrich)
-- Study Sites 
+* Study Sites 
 - Mt. Baker (Freidrich)
 - Grand Mesa (Michelle)
 - ARTIC DEM (Will)
