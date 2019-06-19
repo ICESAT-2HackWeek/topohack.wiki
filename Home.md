@@ -31,7 +31,15 @@ _Taking ICESat-2 to the mountains: a workflow using satellite laser altimetry to
 - [ ] Start creating a python library to make it easier to download by spatial and temporal filters (Joe)
 - [ ] Work with HDF5 files as xarray datasets and/or geopandas/shapely polygons ( )
 - [ ] Compare profile of ATL06 latitude, longitude, h_li to elevations extracted from WADNR lidar DEM over Mt Baker, Washington (Friedrich)
-
+- Study Sites 
+- Mt. Baker (Freidrich)
+- Grand Mesa (Michelle)
+- ARTIC DEM (Will)
+- HMA (All points within glaciers, plot the distribution) (Vibhor)
+- Filtering (Justin/Mariama)
+- US (Comparison with NED) (Amy)
+- Improve profiling code, chip in any geospatial problem in general (Shashank)
+- Clean functions, make everything usable by all (Joe)
 #### Thursday
 - [ ] Evaluate/Compare the topography resolved by ICESat-2 profiles along steep mountains with topographic profiles returned from high-resolution DEMs. 
 - [ ] Get a sense of snow accumulation (depth) by comparing Snow-off DEM over Grand Mesa with winter (October to February) IceSat-2 collects. 
