@@ -28,8 +28,9 @@ _Taking ICESat-2 to the mountains: a workflow using satellite laser altimetry to
 - [ ] Work with data-access notebooks to download ICESat-2 data using spatial and temporal filters (All)
 - [ ] Explore and understand ATL06 products, flags, and theoretical basis  (All)
 - [ ] Learn how to subset ATL06 data based on flags using tutorial notebooks  (All)
-- [ ] Start creating a python library to make it easier to download by spatial and temporal filters (Joe, Friedrich)
-- [ ] Convert the HDF5 files to xarray datasets and/or geopandas/shapely polygons ( )
+- [ ] Start creating a python library to make it easier to download by spatial and temporal filters (Joe)
+- [ ] Work with HDF5 files as xarray datasets and/or geopandas/shapely polygons ( )
+- [ ] Compare profile of ATL06 latitude, longitude, h_li to elevations extracted from WADNR lidar DEM over Mt Baker, Washington ( )
 
 #### Thursday
 - [ ] Evaluate/Compare the topography resolved by ICESat-2 profiles along steep mountains with topographic profiles returned from high-resolution DEMs. 
