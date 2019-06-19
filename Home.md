@@ -9,9 +9,10 @@ _Taking ICESat-2 to the mountains: a workflow using satellite laser altimetry to
 * Compare Snow-off DEM over Grand Mesa with winter (October to February) IceSat-2 collects. 
 
 ## Goals
-- [x] Explore OpenAltimetry and utility with multiple locations and time periods 
-- [ ] Explore and understand ATL06 products, flags, and theoretical basis   
+- [x] Practice collaborating with git 
+- [x] Explore OpenAltimetry and utility with multiple locations and time periods   
 - [ ] Work with tutorial notebook to download ICESat-2 data using spatial and temporal filters
+- [ ] Explore and understand ATL06 products, flags, and theoretical basis 
 - [ ] Learn how to subset ATL03 and ATL06 data based on flags 
 - [ ] Create a python library to make it easier to download by spatial and temporal filters
 - [ ] Convert the HDF5 files to xarray and geopandas/shapely polygons 
