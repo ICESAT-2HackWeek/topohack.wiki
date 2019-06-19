@@ -21,10 +21,10 @@ _Taking ICESat-2 to the mountains: a workflow using satellite laser altimetry to
 - [x] Discuss general objectives (All)
 
 #### Wednesday
-- [ ] Checkin and touch base on objectives for the day/week
-- [ ] Organize individual folders into a single folder
-- [ ] Merge all open pull requests
-- [ ] Make sure everyone is up to date with the latest changes
+- [ ] Checkin and touch base on objectives for the day/week (All)
+- [ ] Organize individual folders into a single folder (All)
+- [ ] Merge all open pull requests (All)
+- [ ] Make sure everyone is up to date with the latest changes (All)
 - [ ] Work with data-access notebooks to download ICESat-2 data using spatial and temporal filters (All)
 - [ ] Explore and understand ATL06 products, flags, and theoretical basis  (All)
 - [ ] Learn how to subset ATL06 data based on flags using tutorial notebooks  (All)
