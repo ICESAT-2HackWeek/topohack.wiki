@@ -26,15 +26,15 @@ _Taking ICESat-2 to the mountains: a workflow using satellite laser altimetry to
 - [x] Merge all open pull requests (All)
 - [x] Make sure everyone is up to date with the latest changes (All)
 - [x] Work with data-access notebooks to download ICESat-2 data using spatial and temporal filters (All)
-- [x] Explore and understand ATL06 [variables](https://nsidc.org/sites/nsidc.org/files/technical-references/ATL06-data-dictionary-v001.pdf), flags, and [theoretical basis](https://icesat-2.gsfc.nasa.gov/sites/default/files/page_files/ICESat2_ATL06_ATBD_r001.pdf) (All)
+- [ ] Explore and understand ATL06 [variables](https://nsidc.org/sites/nsidc.org/files/technical-references/ATL06-data-dictionary-v001.pdf), flags, and [theoretical basis](https://icesat-2.gsfc.nasa.gov/sites/default/files/page_files/ICESat2_ATL06_ATBD_r001.pdf) (All)
 - [ ] Learn how to subset ATL06 data based on flags using tutorial notebooks  (All)
-- [ ] Start creating a python library to make it easier to download by spatial and temporal filters (Joe)
-- [ ] Work with HDF5 files as xarray datasets and/or geopandas/shapely polygons ( )
-- [ ] Compare profile of ATL06 latitude, longitude, h_li to elevations extracted from WADNR lidar DEM over Mt Baker, Washington (Friedrich)
+- [x] Start creating a python library to make it easier to download by spatial and temporal filters (Joe)
+- [x] Work with HDF5 files as xarray datasets and/or geopandas/shapely polygons ( )
+- [ ] Plot profile of ATL06 latitude, longitude, h_li to elevations extracted from reference DEMs (Friedrich)
 - [ ] Get classified map of Grand Mesa from WorldView imagery, download ATL03 and ATL08 data for comparison (Michelle)
 
 #### Thursday
-- [ ] Evaluate/Compare the topography resolved by ICESat-2 profiles along steep mountains with topographic profiles returned from high-resolution DEMs. 
+- [ ] Evaluate/Compare the topography resolved by ICESat-2 profiles along steep mountains with topographic profiles returned from high-resolution DEMs (Friedrich)
 - [ ] Get a sense of snow accumulation (depth) by comparing Snow-off DEM over Grand Mesa with winter (October to February) IceSat-2 collects. 
 
 #### Friday
