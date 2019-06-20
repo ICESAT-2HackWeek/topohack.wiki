@@ -1,4 +1,4 @@
-#### Basic instructions to work from branch
+#### Basic git workflow
 
 ```
 $ git clone https://github.com/ICESAT-2HackWeek/topohack.git  
@@ -13,10 +13,25 @@ $ git add new_file #if adding a new file
 $ git commit -am "Make changes"  
 $ git push origin branch_name  
 ```
-_Complete pull request to master via GitHub UI._  
-_Finally, delete the branch, once the changes have been merged with master._  
+_Complete pull request and merge with master via GitHub UI._  
 
+_Switch back to the master branch._  
+```
+$ git checkout master
+```
+
+_Check that you are on the master branch._  
+```
+$ git branch
+```
+
+_Now delete the branch. This will delete it on GitHub (remote) and locally)._  
 ```
 $ git push origin --delete branch_name
 ```
+_Finally, git pull all the latest changes (yours and others) to your local master branch._  
+```
+$ git pull
+```
+_When you are ready to do more work, checkout another branch and repeat._  
 
