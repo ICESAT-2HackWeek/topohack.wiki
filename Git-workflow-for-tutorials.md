@@ -1,7 +1,7 @@
 Basic workflow to follow along with tutorials and save changes to your fork, while staying up to date with any changes made to the master tutorial.
 
 #### Step 1
-_Fork tutorial reposity via the GitHub web user interface. For example, https://github.com/friedrichknuth/geospatial-analysis forked from https://github.com/ICESAT-2HackWeek/geospatial-analysis ._
+_Fork tutorial repository via the GitHub web user interface. For example, https://github.com/friedrichknuth/geospatial-analysis forked from https://github.com/ICESAT-2HackWeek/geospatial-analysis ._
 
 #### Step 2
 _Now clone the forked tutorial to your machine._
