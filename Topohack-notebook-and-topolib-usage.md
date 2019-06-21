@@ -13,8 +13,8 @@ The `-e` flag enables live changes to the topolib, without you having to execute
 * Integrated Workflow - downloads ICESat-2 data from NSIDC and data from <<_______>>, then performs initial comparisons between the two datasets
 * NSIDC_sample_download.ipynb - use this to download just ICESat-2 data from NSIDC
 * load_srtm - use this to load in SRTM data
-* <<load HP's DEM>>
-* <<load ArcticDEM>>
+* << load HP's DEM >>
+* << load ArcticDEM >>
 * profile_elevation - compare ICESat-2 to other elevation datasets
 * drive_anon_example - import data from Google Drive into <<_______>>
 
