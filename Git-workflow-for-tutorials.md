@@ -36,7 +36,7 @@ $ git checkout -b branch_name
 ```
 
 #### Step 6
-Follow along and make changes.
+Follow along and make changes. Then commit your changes and push them up to your fork, under your branch.
 
 ```
 $ git commit -am "Make changes"  
@@ -45,7 +45,7 @@ $ git push origin branch_name
 
 Now your fork will have your changes backed up to GitHub under your branch.
 
-If additional changes were made to the upstream master tutorial, you can checkout the master branch `$ git checkout master` and repeat step 4. 
+If additional changes were made to the upstream master tutorial, you can checkout the master branch `$ git checkout master` and repeat step 4 to get the latest content, then checkout a new branch with a different name and follow along from there. 
 
 
 ----
