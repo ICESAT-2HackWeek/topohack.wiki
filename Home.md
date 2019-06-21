@@ -3,10 +3,17 @@
 _Taking ICESat-2 to the mountains: a workflow using satellite laser altimetry to resolve topography over complex terrain_
 ## Background
 
-## Objectives
-* Create simplified workflow to extract ICESat-2 [ATL06](https://nsidc.org/data/atl06) data
+## Science Objectives
 * Compare elevation profiles from ICESat-2 [ATL06](https://nsidc.org/data/atl06) products over complex terrain with existing high-resolution DEM datasets
 * Compare Snow-off DEM over Grand Mesa with winter (October to February) IceSat-2 collects. 
+
+## Data Science Objectives
+* Learn how to collaborate as a team via GitHub 
+* Explore Python data science ecosystem
+* Learn how to work on JupyterHub and pull in remote data
+* Create simplified workflow to extract ICESat-2 [ATL06](https://nsidc.org/data/atl06) data
+* Build a pip installable library with convenient data access and wrangling functions
+* Explore Python data visualization and analysis tools
 
 ## GitHub Data Management
 #### Folders
@@ -27,7 +34,7 @@ _Taking ICESat-2 to the mountains: a workflow using satellite laser altimetry to
 * _When possible, data files should be saved or moved outside the repository. This further reduces the risk of committing data to GitHub and also makes the data more easily accessible across the system._
 
 
-## Goals and Agenda
+## Daily Agenda and Objectives
 
 #### Monday
 - [x] Explore OpenAltimetry and utility with multiple locations and time periods (All)
@@ -45,34 +52,33 @@ _Taking ICESat-2 to the mountains: a workflow using satellite laser altimetry to
 - [x] Merge all open pull requests (All)
 - [x] Make sure everyone is up to date with the latest changes (All)
 - [x] Work with data-access notebooks to download ICESat-2 data using spatial and temporal filters (All)
-- [ ] Explore and understand ATL06 [variables](https://nsidc.org/sites/nsidc.org/files/technical-references/ATL06-data-dictionary-v001.pdf), flags, and [theoretical basis](https://icesat-2.gsfc.nasa.gov/sites/default/files/page_files/ICESat2_ATL06_ATBD_r001.pdf) (All)
-- [ ] Learn how to subset ATL06 data based on flags using tutorial notebooks  (All)
+- [x] Explore and understand ATL06 [variables](https://nsidc.org/sites/nsidc.org/files/technical-references/ATL06-data-dictionary-v001.pdf), flags, and [theoretical basis](https://icesat-2.gsfc.nasa.gov/sites/default/files/page_files/ICESat2_ATL06_ATBD_r001.pdf) (All)
+- [x] Learn how to subset ATL06 data based on flags using tutorial notebooks  (All)
 - [x] Start creating a python library to make it easier to download by spatial and temporal filters (Joe)
 - [x] Work with HDF5 files as xarray datasets and/or geopandas/shapely polygons ( )
-- [ ] Plot profile of ATL06 latitude, longitude, h_li to elevations extracted from reference DEMs ( )
+- [x] Plot profile of ATL06 latitude, longitude, h_li to elevations extracted from reference DEMs (Friedrich)
 - [ ] Get classified map of Grand Mesa from WorldView imagery, download ATL03 and ATL08 data for comparison (Michelle)
 
 #### Thursday
-- [ ] Evaluate/Compare the topography resolved by ICESat-2 profiles along steep mountains with topographic profiles returned from high-resolution DEMs ( )
+- [x] Data Filtering (Justin/Mariama)
+- [x] Improve profiling code, chip in any geospatial problem in general (Shashank, Friedrich)
+- [x] Clean functions, make everything usable by all (Joe, Justin, Friedrich)
+- [ ] Evaluate/Compare the topography resolved by ICESat-2 profiles along steep mountains with topographic profiles returned from high-resolution DEMs
 - [ ] Get a sense of snow accumulation (depth) by comparing Snow-off DEM over Grand Mesa with winter (October to February) IceSat-2 collects. 
 
 #### Friday
 - [ ] Summarize progress and next steps
 
+#### Additional Objectives
+- [ ] Intersect ICESat-2 data with RGI glacier polygons to get a sense of bare ground coverage near glaciers.  
+- [ ] Generate DEM for GM using ASP and compare with ATL06
+
 ## Study Sites and Objectives (as converged on Wednesday)
-- Mt. Baker (Friedrich)
 - Grand Mesa (Michelle/HP)
 - ARTIC DEM (Will)
 - HMA (All points within glaciers, plot the distribution) (Vibhor)
-- Data Filtering (Justin/Mariama)
+- Mt. Baker (Friedrich)
 - US (Comparison with NED) (Amy)
-- Improve profiling code, chip in any geospatial problem in general (Shashank)
-- Clean functions, make everything usable by all (Joe)
-
-#### Might be nice or useful...
-- [ ] Intersect ICESat-2 data with RGI glacier polygons to get a sense of bare ground coverage near glaciers.  
-- [ ] Generate DEM for GM using ASP and compare with ATL06
- 
 
 ## Methods/Planned Approach
 
