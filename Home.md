@@ -30,11 +30,11 @@ _Taking ICESat-2 to the mountains: a workflow using satellite laser altimetry to
 - [ ] Learn how to subset ATL06 data based on flags using tutorial notebooks  (All)
 - [x] Start creating a python library to make it easier to download by spatial and temporal filters (Joe)
 - [x] Work with HDF5 files as xarray datasets and/or geopandas/shapely polygons ( )
-- [ ] Plot profile of ATL06 latitude, longitude, h_li to elevations extracted from reference DEMs (Friedrich)
+- [ ] Plot profile of ATL06 latitude, longitude, h_li to elevations extracted from reference DEMs ()
 - [ ] Get classified map of Grand Mesa from WorldView imagery, download ATL03 and ATL08 data for comparison (Michelle)
 
 #### Thursday
-- [ ] Evaluate/Compare the topography resolved by ICESat-2 profiles along steep mountains with topographic profiles returned from high-resolution DEMs (Friedrich)
+- [ ] Evaluate/Compare the topography resolved by ICESat-2 profiles along steep mountains with topographic profiles returned from high-resolution DEMs ()
 - [ ] Get a sense of snow accumulation (depth) by comparing Snow-off DEM over Grand Mesa with winter (October to February) IceSat-2 collects. 
 
 #### Friday
