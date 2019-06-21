@@ -8,7 +8,25 @@ _Taking ICESat-2 to the mountains: a workflow using satellite laser altimetry to
 * Compare elevation profiles from ICESat-2 [ATL06](https://nsidc.org/data/atl06) products over complex terrain with existing high-resolution DEM datasets
 * Compare Snow-off DEM over Grand Mesa with winter (October to February) IceSat-2 collects. 
 
-## Goals and Agenda
+## GitHub Data Management
+#### Folders
+* topolib: main library with custom python functions built by the team
+* scripts: utilities to be run from command line
+* notebooks: example notebooks to use as a reference
+* images: static figures and images to be pulled into notebooks
+* contributors: scratch space for team members to work without risk of merge conflict
+
+#### Files
+* .gitignore: file that tells git to ignore certain file types
+* LICENSE: default licence
+* README.md: landing page
+* setup.py: utility to install topolib library
+
+#### Other
+* _To avoid commit large amounts of data to the github repo, common file types (.h5, .tif, .laz) are added to the gitignore._
+* _When possible, data files should be saved or moved outside the repository. This further reduces the risk of committing data to GitHub and also makes the data more easily accessible across the system._
+
+
 ## Goals and Agenda
 
 #### Monday
