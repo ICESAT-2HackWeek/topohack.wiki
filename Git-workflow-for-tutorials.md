@@ -41,7 +41,7 @@ $ git push origin branch_name
 ```
 _Now your fork will have your changes backed up to GitHub under your branch._ 
 
-_If additional changes were made to the upstream master tutorial, you can checkout the master branch `$ git checkout -b master' and repeat step 4._  
+_If additional changes were made to the upstream master tutorial, you can checkout the master branch `$ git checkout -b master` and repeat step 4._  
 
 
 ----
