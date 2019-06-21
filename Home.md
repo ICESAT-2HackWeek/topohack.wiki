@@ -9,6 +9,7 @@ _Taking ICESat-2 to the mountains: a workflow using satellite laser altimetry to
 * Compare Snow-off DEM over Grand Mesa with winter (October to February) IceSat-2 collects. 
 
 ## Goals and Agenda
+## Goals and Agenda
 
 #### Monday
 - [x] Explore OpenAltimetry and utility with multiple locations and time periods (All)
