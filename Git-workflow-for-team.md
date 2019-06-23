@@ -25,13 +25,17 @@ _Check that you are on the master branch._
 $ git branch
 ```
 
-_Now delete the branch. This will delete it on GitHub (remote) and locally)._  
+_Now delete the branch. This will delete it on GitHub (remote) and locally (not needed if you click the "delete branch" button on github page)._  
 ```
 $ git push origin --delete branch_name
 ```
 _Finally, git pull all the latest changes (yours and others) to your local master branch._  
 ```
 $ git pull
+```
+_(HP) I had to do one more step to delete my branch locally:._
+```
+$ git branch -d delete
 ```
 _When you are ready to do more work, checkout another branch and repeat._  
 
