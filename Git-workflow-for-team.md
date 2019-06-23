@@ -35,7 +35,7 @@ $ git pull
 ```
 _(HP) I had to do one more step to delete my branch locally:._
 ```
-$ git branch -d delete
+$ git branch -d branch_name
 ```
 _When you are ready to do more work, checkout another branch and repeat._  
 
